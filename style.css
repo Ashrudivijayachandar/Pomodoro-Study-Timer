@@ -1,0 +1,97 @@
+body {
+    font-family: Arial;
+    background-color: #F8F6F0;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    border: 2px solid #7B5D4F;
+}
+
+h1 {
+    color: #7B5D4F;
+}
+
+h2 {
+    color: #A89A8E;
+}
+
+#timer {
+    font-size: 60px;
+    color: #7B5D4F;
+    margin: 20px;
+}
+
+button {
+    background-color: #7B5D4F;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #6B4D3B;
+}
+
+#pauseBtn {
+    background-color: #A89A8E;
+}
+
+#pauseBtn:hover {
+    background-color: #8E8173;
+}
+
+#resetBtn {
+    background-color: #4A3428;
+}
+
+#resetBtn:hover {
+    background-color: #3D2B1F;
+}
+
+#focusBtn, #breakBtn {
+    background-color: #D4CEC5;
+    color: #4A3428;
+}
+
+#focusBtn:hover, #breakBtn:hover {
+    background-color: #C8C2B8;
+}
+
+hr {
+    margin: 30px 0;
+    border: 1px solid #D4CEC5;
+}
+
+#sessionCount {
+    font-size: 24px;
+    font-weight: bold;
+    color: #7B5D4F;
+}
+
+#clearStatsBtn {
+    background-color: #A89A8E;
+    font-size: 12px;
+    padding: 8px 15px;
+}
+
+input {
+    padding: 8px;
+    font-size: 14px;
+    width: 80px;
+    border: 2px solid #D4CEC5;
+    margin: 0 5px;
+}
+
+label {
+    color: #7B5D4F;
+    font-size: 14px;
+}
